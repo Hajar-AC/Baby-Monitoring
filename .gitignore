@@ -1,0 +1,50 @@
+# Créer directement le fichier .gitignore avec le contenu
+cat > .gitignore << 'EOF'
+# Virtual environment
+venv/
+.venv/
+baby_room_server/.venv/
+__pycache__/
+*.pyc
+
+
+# Heavy libraries
+baby_room_server/lib/
+baby_monitoring_app/lib/
+
+# TensorFlow models
+*.pb
+
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Firebase secret key
+firebase_key.json
+serviceAccountKey.json
+
+# Firebase secretsecrets
+*.json
+baby_room_server/*.json
+Cry_detection_Model/*firebase-adminsdk*.json
+
+
+baby_monitoring_app/lib/*.pb
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Optional: ignore models (ENLEVE si tu veux push les .pkl)
+# *.pkl
+EOF

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src * 'unsafe-inline' 'unsafe-eval'; img-src * data:;">
+    <style>
+        body { margin:0; padding:0; background:black; }
+        img { width:100%; height:100vh; object-fit:cover; }
+        .error { color:white; text-align:center; padding:20px; }
+    </style>
+</head>
+<body>
+    <img id="stream" src="http://10.85.126.241:81/stream" 
+         onerror="this.style.display='none'; document.getElementById('error').style.display='block';">
+    <div id="error" class="error" style="display:none;">
+        Erreur de connexion à la caméra<br>
+        <button onclick="location.reload()">Réessayer</button>
+    </div>
+</body>
+</html>

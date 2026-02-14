@@ -1,0 +1,4 @@
+Flask==2.3.3
+tensorflow==2.15.0  # Version spécifique compatible Pi 5 et TF1 compat
+firebase-admin==6.5.0
+python-dotenv==1.0.0  # Optionnel : pour gérer vos clés API en local

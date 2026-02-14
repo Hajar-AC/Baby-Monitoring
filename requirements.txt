@@ -1,0 +1,8 @@
+numpy
+librosa
+sounddevice
+scikit-learn
+xgboost
+firebase-admin
+flask
+opencv-python
